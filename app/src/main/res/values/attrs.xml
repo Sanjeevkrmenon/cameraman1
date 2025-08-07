@@ -1,0 +1,8 @@
+<resources>
+    <declare-styleable name="FaceOverlayView">
+        <attr name="boxColor" format="color" />
+        <attr name="boxStrokeWidth" format="dimension" />
+        <attr name="textColor" format="color" />
+        <attr name="textSize" format="dimension" />
+    </declare-styleable>
+</resources>
